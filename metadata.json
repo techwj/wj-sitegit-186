@@ -1,0 +1,59 @@
+{
+  "siteId": "succulent-care-guide",
+  "generatedAt": "2026-06-04T11:35:45.290703",
+  "categories": [
+    "beginner-succulent-care-guide",
+    "advanced-succulent-care-guide",
+    "tips-succulent-care-guide",
+    "history-succulent-care-guide",
+    "trending-succulent-care-guide",
+    "tutorials-succulent-care-guide"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-succulent-care-guide",
+      "category_name": "Beginner Succulent Care Guide"
+    },
+    {
+      "category_slug": "advanced-succulent-care-guide",
+      "category_name": "Advanced Succulent Care Guide"
+    },
+    {
+      "category_slug": "tips-succulent-care-guide",
+      "category_name": "Succulent Care Guide Tips"
+    },
+    {
+      "category_slug": "history-succulent-care-guide",
+      "category_name": "Succulent Care Guide History"
+    },
+    {
+      "category_slug": "trending-succulent-care-guide",
+      "category_name": "Trending Succulent Care Guide"
+    },
+    {
+      "category_slug": "tutorials-succulent-care-guide",
+      "category_name": "Succulent Care Guide Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "succulent-care-guide",
+    "color_scheme": {
+      "name": "Warm Orange",
+      "primary": "#c2410c",
+      "secondary": "#f97316",
+      "accent": "#fdba74",
+      "background": "#fff7ed",
+      "text": "#7c2d12",
+      "light": "#ffedd5"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "sidebar",
+    "site_title": "Succulent Care Guide Central",
+    "articles_per_row": 1
+  }
+}

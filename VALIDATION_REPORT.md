@@ -1,0 +1,88 @@
+# Validation Report - succulent-care-guide
+
+Generated: 2026-06-04T11:35:45.290247
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Succulent Care Guide
+- ✓ Article word count OK: Beginner Succulent Care Guide: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Succulent Care Guide
+- ✓ Article word count OK: Beginner Succulent Care Guide Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Succulent Care Guide
+- ✓ Article word count OK: Beginner Succulent Care Guide in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Succulent Care Guide
+- ✓ Article word count OK: Common Mistakes in Beginner Succulent Care Guide
+- ✓ Article word count OK: Beginner Succulent Care Guide for Beginners
+- ✓ Article word count OK: Advanced Beginner Succulent Care Guide Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Succulent Care Guide
+- ✓ Article word count OK: Advanced Succulent Care Guide: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Succulent Care Guide
+- ✓ Article word count OK: Advanced Succulent Care Guide Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Succulent Care Guide
+- ✓ Article word count OK: Advanced Succulent Care Guide in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Succulent Care Guide
+- ✓ Article word count OK: Common Mistakes in Advanced Succulent Care Guide
+- ✓ Article word count OK: Advanced Succulent Care Guide for Beginners
+- ✓ Article word count OK: Advanced Advanced Succulent Care Guide Techniques
+- ✓ Article word count OK: The Ultimate Guide to Succulent Care Guide Tips
+- ✓ Article word count OK: Succulent Care Guide Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Succulent Care Guide Tips
+- ✓ Article word count OK: Succulent Care Guide Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Succulent Care Guide Tips
+- ✓ Article word count OK: Succulent Care Guide Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Succulent Care Guide Tips
+- ✓ Article word count OK: Common Mistakes in Succulent Care Guide Tips
+- ✓ Article word count OK: Succulent Care Guide Tips for Beginners
+- ✓ Article word count OK: Advanced Succulent Care Guide Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Succulent Care Guide History
+- ✓ Article word count OK: Succulent Care Guide History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Succulent Care Guide History
+- ✓ Article word count OK: Succulent Care Guide History Tips and Best Practices
+- ✓ Article word count OK: The History of Succulent Care Guide History
+- ✓ Article word count OK: Succulent Care Guide History in 2026: Current Trends
+- ✓ Article word count OK: Future of Succulent Care Guide History
+- ✓ Article word count OK: Common Mistakes in Succulent Care Guide History
+- ✓ Article word count OK: Succulent Care Guide History for Beginners
+- ✓ Article word count OK: Advanced Succulent Care Guide History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Succulent Care Guide
+- ✓ Article word count OK: Trending Succulent Care Guide: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Succulent Care Guide
+- ✓ Article word count OK: Trending Succulent Care Guide Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Succulent Care Guide
+- ✓ Article word count OK: Trending Succulent Care Guide in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Succulent Care Guide
+- ✓ Article word count OK: Common Mistakes in Trending Succulent Care Guide
+- ✓ Article word count OK: Trending Succulent Care Guide for Beginners
+- ✓ Article word count OK: Advanced Trending Succulent Care Guide Techniques
+- ✓ Article word count OK: The Ultimate Guide to Succulent Care Guide Tutorials
+- ✓ Article word count OK: Succulent Care Guide Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Succulent Care Guide Tutorials
+- ✓ Article word count OK: Succulent Care Guide Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Succulent Care Guide Tutorials
+- ✓ Article word count OK: Succulent Care Guide Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Succulent Care Guide Tutorials
+- ✓ Article word count OK: Common Mistakes in Succulent Care Guide Tutorials
+- ✓ Article word count OK: Succulent Care Guide Tutorials for Beginners
+- ✓ Article word count OK: Advanced Succulent Care Guide Tutorials Techniques
+- ✓ Ad configuration validated
